@@ -21,10 +21,10 @@ public class Transaction {
     private String id;
 
     @Column(nullable = false)
-    private String sendAccountNumber;
+    private String senderAccountNumber;
 
     @Column(nullable = false)
-    private String receiveAccountNumber;
+    private String receiverAccountNumber;
 
     @Column(nullable = false, precision = 15, scale = 2)
     private BigDecimal amount;
